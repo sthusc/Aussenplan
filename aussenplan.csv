@@ -1,20 +1,20 @@
 Objekt-Nr.;Objekt;r1 zu Messpunkt1 (m);r2 zu Messpunkt2 (m);Position;x (m);y (m)
 ;Messpunkt 1;;9,43;;0,000;0,000
-;Messpunkt 2;9,43;;;9,430;0,000
-3;Terrasse 1 vorn;24,860;19,820;oben;16,655;-18,456
-4;Terrasse 2 hinten;28,340;23,840;oben;17,165;-22,550
-5;Pool Einlauf;5,380;8,650;oben;2,282;-4,872
-6;Baum 261100;11,360;2,037;oben;11,337;-0,715
-7;Baum 241327;4,300;11,600;unten;-1,439;4,052
-8;Ecke Wintergarten 1;12,200;16,560;unten;-1,934;12,046
-9;Ecke Wintergarten 2;12,710;15,250;unten;0,949;12,674
-10;Ecke Eingang 1;15,040;15,750;unten;3,556;14,614
-11;Ecke Saal 1;14,900;13,470;unten;6,866;13,224
-12;Ecke Saal 2;19,900;15,130;unten;13,575;14,551
-13;Strauch 1;10,000;3,300;oben;9,440;-3,300
-14;Strauch 2 geschützt;11,000;4,000;oben;10,282;-3,908
-15;Strauch 3;5,010;5,050;oben;4,694;-1,752
-16;Apfelbaum 1;2,990;9,330;oben;0,573;-2,934
-17;Strauch 4;3,500;12,820;oben;-3,350;-1,014
-18;Apfelbaum 3 Topf;12,400;16,500;oben;-1,568;-12,301
-19;Ampfelbaum 2;21,550;20,600;oben;6,838;-20,436
+;Messpunkt 2 (um 180° gedreht);9,43;;;-9,430;0,000
+3;Terrasse 1 vorn;24,860;19,820;oben;-16,655;18,456
+4;Terrasse 2 hinten;28,340;23,840;oben;-17,165;22,550
+5;Pool Einlauf;5,380;8,650;oben;-2,282;4,872
+6;Baum 261100;11,360;2,037;oben;-11,337;0,715
+7;Baum 241327;4,300;11,600;unten;1,439;-4,052
+8;Ecke Wintergarten 1;12,200;16,560;unten;1,934;-12,046
+9;Ecke Wintergarten 2;12,710;15,250;unten;-0,949;-12,674
+10;Ecke Eingang 1;15,040;15,750;unten;-3,556;-14,614
+11;Ecke Saal 1;14,900;13,470;unten;-6,866;-13,224
+12;Ecke Saal 2;19,900;15,130;unten;-13,575;-14,551
+13;Strauch 1;10,000;3,300;oben;-9,440;3,300
+14;Strauch 2 geschützt;11,000;4,000;oben;-10,282;3,908
+15;Strauch 3;5,010;5,050;oben;-4,694;1,752
+16;Apfelbaum 1;2,990;9,330;oben;-0,573;2,934
+17;Strauch 4;3,500;12,820;oben;3,350;1,014
+18;Apfelbaum 3 Topf;12,400;16,500;oben;1,568;12,301
+19;Ampfelbaum 2;21,550;20,600;oben;-6,838;20,436
