@@ -1,0 +1,4530 @@
+BEGIN:VCALENDAR
+PRODID:-//AWISTA Kommunal GmbH//Ventura 1.0 MIMEDIR//DE
+VERSION:2.0
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20261221_TRASH
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20261220T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20261223_WASTE_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20261222T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20261223_ORGANIC_WASTE
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20261222T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20261229_TRASH
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20261228T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20261231_RECYCABLE_WASTE
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20261230T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20261231_WASTE_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20261230T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270105_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270104T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270107_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270106T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270107_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270106T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270112_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270111T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270114_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270113T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270114_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270113T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270119_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270118T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270121_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270120T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270121_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270120T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270126_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270125T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270128_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270127T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270128_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270127T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270202_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270201T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270204_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270203T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270204_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270203T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270210_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270209T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270212_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270211T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270212_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270211T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270216_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270215T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270218_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270217T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270218_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270217T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270223_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270222T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270225_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270224T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270225_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270224T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270302_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270301T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270304_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270303T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270304_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270303T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270309_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270308T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270311_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270310T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270311_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270310T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270311_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270310T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270316_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270315T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270318_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270317T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270318_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270317T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270323_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270322T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270325_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270324T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270325_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270324T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270325_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270324T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270331_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270330T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270402_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270401T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270402_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270401T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270406_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270405T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270408_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270407T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270408_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270407T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270408_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270407T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270413_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270412T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270415_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270414T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270415_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270414T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270420_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270419T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270422_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270421T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270422_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270421T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270422_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270421T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270427_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270426T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270429_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270428T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270429_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270428T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270504_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270503T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270507_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270506T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270507_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270506T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270507_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270506T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270511_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270510T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270513_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270512T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270513_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270512T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270519_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270518T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270521_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270520T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270521_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270520T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270521_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270520T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270525_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270524T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270528_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270527T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270528_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270527T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270601_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270531T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270603_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270602T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270603_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270602T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270603_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270602T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270608_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270607T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270610_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270609T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270610_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270609T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270615_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270614T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270617_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270616T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270617_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270616T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270617_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270616T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270622_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270621T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270624_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270623T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270624_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270623T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270629_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270628T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270701_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270630T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270701_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270630T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270701_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270630T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270706_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270705T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270708_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270707T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270708_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270707T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270713_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270712T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270715_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270714T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270715_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270714T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270715_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270714T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270720_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270719T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270722_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270721T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270722_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270721T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270727_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270726T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270729_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270728T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270729_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270728T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270729_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270728T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270803_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270802T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270805_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270804T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270805_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270804T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270810_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270809T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270812_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270811T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270812_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270811T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270812_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270811T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270817_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270816T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270819_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270818T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270819_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270818T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270824_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270823T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270826_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270825T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270826_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270825T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270826_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270825T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270831_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270830T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270902_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270901T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270902_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270901T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270907_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270906T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270909_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270908T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270909_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270908T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270909_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270908T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270914_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270913T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270916_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270915T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270916_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270915T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270921_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270920T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270923_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270922T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270923_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270922T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270923_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270922T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270928_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270927T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270930_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270929T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20270930_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20270929T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271005_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271004T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271007_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271006T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271007_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271006T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271007_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271006T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271012_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271011T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271014_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271013T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271014_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271013T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271019_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271018T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271021_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271020T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271021_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271020T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271021_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271020T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271026_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271025T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271028_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271027T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271028_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271027T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271103_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271102T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271105_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271104T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271105_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271104T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271105_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271104T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271109_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271108T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271111_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271110T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271111_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271110T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271116_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271115T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271118_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271117T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271118_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271117T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271118_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271117T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271123_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271122T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271125_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271124T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271125_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271124T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271130_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271129T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271202_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271201T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271202_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271201T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271207_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271206T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271209_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271208T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271209_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271208T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271214_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271213T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271216_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271215T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271216_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271215T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271221_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271220T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271223_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271222T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271223_ORGANIC
+DTSTAMP:20261224T144340Z
+SUMMARY:Bioabfall (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Bioabfall (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271222T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271228_RESIDUAL
+DTSTAMP:20261224T144340Z
+SUMMARY:Restmüll (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Restmüll (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271227T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271230_RECYCLABLES
+DTSTAMP:20261224T144340Z
+SUMMARY:Wertstoff (Vollservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Wertstoff (Vollservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271229T180000
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+DESCRIPTION:Hinweis: Es kann jederzeit zu Änderungen der Leerungstage komm
+ en. Diese werden nicht automatisch im Kalender angezeigt.\nÜbe
+ rprüfen Sie regelmäßig Ihre Abfuhrtermine oder nutzen Sie di
+ e AWISTA App für aktuelle Abfuhrerinnerungen.\n\nAWISTA\nKommu
+ nal GmbH\nHöherweg 100\n40233 Düsseldorf
+LOCATION:Ludolfstraße 18\n40597 Düsseldorf\, Deutschland
+GEO:51.16352;6.859
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:619afb2c-4e51-44b9-b494-96ce82834cc2_20271230_PAPER
+DTSTAMP:20261224T144340Z
+SUMMARY:Papier (Teilservice)
+CLASS:PUBLIC
+CREATED:20261224T144340Z
+LAST-MODIFIED:20261224T144340Z
+URL:http://www.awista-kommunal.de/abfallkalender/619afb2c-4e51-44b9-b494-96ce82834cc2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Papier (Teilservice) morgen
+TRIGGER;VALUE=DATE-TIME:20271229T180000
+END:VALARM
+END:VEVENT
+END:VCALENDAR
